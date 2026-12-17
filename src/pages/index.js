@@ -6,4 +6,6 @@ import Cart from '../pages/CartPage';
 import Error from '../pages/ErrorPage';
 import Checkout from '../pages/CheckoutPage';
 import PrivateRoute from '../pages/PrivateRoute';
-import Contact from '../pages/Contact';
+import Contact from '../pages/ContactPage';
+
+export { Home, About, Cart, Error, Checkout, PrivateRoute, Contact };
