@@ -8,4 +8,14 @@ import Checkout from '../pages/CheckoutPage';
 import PrivateRoute from '../pages/PrivateRoute';
 import Contact from '../pages/ContactPage';
 
-export { Home, About, Cart, Error, Checkout, PrivateRoute, Contact };
+export {
+  Home,
+  About,
+  Cart,
+  Error,
+  Checkout,
+  PrivateRoute,
+  Products,
+  SingleProduct,
+  Contact,
+};

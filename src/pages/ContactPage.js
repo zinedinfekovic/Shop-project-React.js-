@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import { PageHero } from '../components';
 import aboutImg from '../assets/hero-bcg.jpeg';
+import { Contact } from '.';
 
 const ContactPage = () => {
   return <h4>Contact page</h4>;
@@ -34,4 +35,4 @@ const Wrapper = styled.section`
     grid-template-columns: 1fr 1fr;
   }
 `;
-export default AboutPage;
+export default ContactPage;
