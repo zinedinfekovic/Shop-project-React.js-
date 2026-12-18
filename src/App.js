@@ -17,20 +17,19 @@ import {
 function App() {
   return (
     <Router>
-      <Navbar></Navbar>
-      <Sidebar></Sidebar>
+      <Navbar />
+      <Sidebar />
       <Routes>
         <Route path='/' element={<Home />}></Route>
-        <Route path='/products' element={<Products />}></Route>
-        <Route path='/singleproduct' element={<SingleProduct />}></Route>
-        <Route path='/about' element={<About />}></Route>
-        <Route path='/cart' element={<Cart />}></Route>
-        <Route path='/error' element={<Error />}></Route>
-        <Route path='/checkout' element={<Checkout />}></Route>
-        <Route path='/contact' element={<Contact />}></Route>
-        <Route path='/privateroute' element={<PrivateRoute />}></Route>
+        <Route path='about' element={<About />}></Route>
+        <Route path='cart' element={<Cart />}></Route>
+        <Route path='products' element={<Products />}></Route>
+        <Route path='product/:id' element={<SingleProduct />}></Route>
+        <Route path='checkout' element={<Checkout />}></Route>
+        <Route path='contact' element={<Contact />}></Route>
+        <Route path='*' element={<Error />}></Route>
       </Routes>
-      <Footer></Footer>
+      <Footer />
     </Router>
   );
 }
