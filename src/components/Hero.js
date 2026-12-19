@@ -1,12 +1,33 @@
-import React from 'react'
-import styled from 'styled-components'
-import { Link } from 'react-router-dom'
-import heroBcg from '../assets/hero-bcg.jpeg'
-import heroBcg2 from '../assets/hero-bcg-2.jpeg'
+import React from 'react';
+import styled from 'styled-components';
+import { Link } from 'react-router-dom';
+import heroBcg from '../assets/hero-bcg.jpeg';
+import heroBcg2 from '../assets/hero-bcg-2.jpeg';
 
 const Hero = () => {
-  return <h4>hero</h4>
-}
+  return (
+    <Wrapper className='section-center'>
+      <article className='content'>
+        <h1>
+          Design your <br /> Comfort Zone
+        </h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam qui
+          voluptatum pariatur doloremque libero dignissimos deleniti atque,
+          magnam vel at quis consectetur, fuga natus id totam nostrum distinctio
+          tempore maxime!
+        </p>
+        <Link className='btn hero-btn' to='/products'>
+          SHOP NOW
+        </Link>
+      </article>
+      <div className='img-container'>
+        <img className='main-img' src={heroBcg} alt='heroBcg' />
+        <img className='accent-img' src={heroBcg2} alt='heroBcg2' />
+      </div>
+    </Wrapper>
+  );
+};
 
 const Wrapper = styled.section`
   min-height: 60vh;
@@ -68,6 +89,6 @@ const Wrapper = styled.section`
       border-radius: var(--radius);
     }
   }
-`
+`;
 
-export default Hero
+export default Hero;
