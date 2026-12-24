@@ -12,11 +12,28 @@ import {
   PageHero,
 } from '../components';
 import styled from 'styled-components';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 
 const SingleProductPage = () => {
-  const data = useParams();
-  console.log(data);
+  const { id } = useParams();
+  console.log(id);
+  const navigate = useNavigate();
+  const {
+    single_product_loading,
+    single_product_error,
+    single_product,
+    fetchSingleProduct,
+  } = useProductsContext();
+  useEffect(() => {
+    fetchSingleProduct(`${url}${id}`);
+  }, [id]);
+  useEffect(() => {
+    if (single_product_error) {
+      setTimeout(() => {
+        navigate('/');
+      }, 1000);
+    }
+  }, [single_product_error]);
   return <Wrapper></Wrapper>;
 };
 
