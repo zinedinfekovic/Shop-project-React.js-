@@ -61,7 +61,13 @@ export const ProductsProvider = ({ children }) => {
   }, []);
   return (
     <ProductsContext.Provider
-      value={{ ...state, closeSidebar, openSidebar, fetchProducts }}
+      value={{
+        ...state,
+        closeSidebar,
+        openSidebar,
+        fetchProducts,
+        fetchSingleProduct,
+      }}
     >
       {children}
     </ProductsContext.Provider>
