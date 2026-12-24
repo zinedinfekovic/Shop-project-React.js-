@@ -17,7 +17,7 @@ const Services = () => {
         </article>
         <div className='services-center'>
           {services.map(service => {
-            console.log(service);
+            // console.log(service);
             const { icon, id, text, title } = service;
             return (
               <article key={id} className='service'>
